@@ -2,4 +2,4 @@ This wiki describes the Android software package to be used in a Rainforest Conn
 
 As this software is designed to also work on older Android hardware, the wiki also includes brief guide in installing CyanogenMod aftermarket firmware on an IDEOS U8150.
 
-[* Environmental Setup: IDEOS U8150](https://github.com/rfcx/rfcx-src-android/wiki/Environmental-Setup:-IDEOS-U8150)
+* [Environmental Setup: IDEOS U8150](https://github.com/rfcx/rfcx-src-android/wiki/Environmental-Setup:-IDEOS-U8150)
