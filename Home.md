@@ -1,1 +1,5 @@
-Welcome to the rfcx-src-android wiki!
+This wiki describes the Android software package to be used in a Rainforest Connection "Source".
+
+As this software is designed to also work on older Android hardware, the wiki also includes brief guide in installing CyanogenMod aftermarket firmware on an IDEOS U8150.
+
+* Environmental Setup: IDEOS U8150
