@@ -6,17 +6,19 @@ From a factory reset IDEOS 8150, perform the following steps.
 4. Connect to Wi-Fi / GSM
 5. Settings -> Applications -> Unknown Sources -> ON
 6. Settings -> Applications -> Development -> USB Debugging -> ON
-7. Install z4root.apk from [here](dl/z4root-1.3.0.apk)
-8. Open z4root.apk, and run "Permanent Root". Process will complete, and device will reboot automatically.
-9. Once rebooted, turn device off again.
-10. On device holdi **Power + Volume Down + End Call** buttons down for 5 seconds.
-11. Connect device to computer via USB
-12. In Terminal type: fastboot devices (you should see some feedback)
-13. Download [ClockworkMod Recovery 3.0.2.4 for IDEOS](dl/recovery-clockwork-3.0.2.4-ideos.img)
-14. Type: fastboot flash recovery recovery-clockwork-3.0.2.4-ideos.img
-15. When complete, type: fastboot reboot
-16. Once rebooted, type: adb reboot recovery
-17. On device, from recovery mode: Choose: install zip from sdcard -> choose zip from sdcard -> cm-7.2.0-u8150.zip
-18. On device, from recovery mode: Choose: install zip from sdcard -> choose zip from sdcard -> gapps-gb-20110828-signed.zip
-19. On device, from recovery mode: Choose: Advanced -> Fix Permissions
-19. On device, from recovery mode: Choose: reboot system now
+7. Download z4root.apk from [here](dl/z4root-1.3.0.apk)
+8. Download CyanogenMod 7.2 from [here](dl/cm-7.2.0-u8150.zip) (will be saved to SD card)
+9. Download Google Apps from [here](dl/gapps-gb-20110828-signed.zip) (will be saved to SD card)
+10. Open z4root.apk, and run "Permanent Root". Process will complete, and device will reboot automatically.
+11. Once rebooted, turn device off again.
+12. On device holdi **Power + Volume Down + End Call** buttons down for 5 seconds.
+13. Connect device to computer via USB
+14. In Terminal type: fastboot devices (you should see some feedback)
+15. Download [ClockworkMod Recovery 3.0.2.4 for IDEOS](dl/recovery-clockwork-3.0.2.4-ideos.img)
+16. Type: fastboot flash recovery recovery-clockwork-3.0.2.4-ideos.img
+17. When complete, type: fastboot reboot
+18. Once rebooted, type: adb reboot recovery
+19. On device, from recovery mode: Choose: install zip from sdcard -> choose zip from sdcard -> cm-7.2.0-u8150.zip
+20. On device, from recovery mode: Choose: install zip from sdcard -> choose zip from sdcard -> gapps-gb-20110828-signed.zip
+21. On device, from recovery mode: Choose: Advanced -> Fix Permissions
+22. On device, from recovery mode: Choose: reboot system now
