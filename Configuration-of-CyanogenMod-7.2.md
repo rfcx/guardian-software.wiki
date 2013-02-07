@@ -5,3 +5,34 @@ From clean install of CyanogenMod 7.2, perform the following steps.
 * Wireless & networks -> Mobile Network -> Intl data roaming -> ON
 * Wireless & networks -> Mobile Network -> Natl data roaming -> ON
 * Wireless & networks -> Mobile Network -> Use only 2G networks -> ON
+
+* Call settings -> Vibrate on answer -> OFF
+* Call settings -> Vibrate on hangup -> OFF
+* Call settings -> Missed call LED notify -> OFF
+* Call settings -> Voicemail notifications -> OFF
+
+* Date & time settings -> Automatic -> ON
+* Date & time settings -> Use 24-hour format -> ON
+* Date & time settings -> Select date format -> 31/12/20XX
+
+* ADWLauncher -> Screen prefs -> Wallpaper scrolling -> OFF
+* ADWLauncher -> Screen prefs -> Wallpaper scrolling -> OFF
+* ADWLauncher -> to finish...
+
+* CyanogenMod settings -> to finish
+
+* Sound -> to finish
+
+* Profiles -> to finish
+
+* Display -> to finish
+
+* Location & security -> to finish
+
+* Applications -> to finish
+
+* Accounts & sync -> to finish
+
+* Privacy -> to finish
+
+* Storage -> to finish
