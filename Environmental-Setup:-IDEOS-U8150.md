@@ -7,7 +7,7 @@ From a factory reset IDEOS 8150, perform the following steps.
 5. Settings -> Applications -> Unknown Sources -> ON
 6. Settings -> Applications -> Development -> USB Debugging -> ON
 7. Download z4root.apk from [http://bit.ly/11rmehL](dl/z4root-1.3.0.apk)
-8. Download CyanogenMod 7.2 from [here](dl/cm-7.2.0-u8150.zip) (will be saved to SD card)
+8. Download CyanogenMod 7.2 from [http://bit.ly/VFvtmI](dl/cm-7.2.0-u8150.zip) (will be saved to SD card)
 9. Download Google Apps from [here](dl/gapps-gb-20110828-signed.zip) (will be saved to SD card)
 10. Open z4root.apk, and run "Permanent Root". Process will complete, and device will reboot automatically.
 11. Once rebooted, turn device off again.
