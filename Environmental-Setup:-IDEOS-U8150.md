@@ -11,7 +11,7 @@ From a factory reset IDEOS 8150, perform the following steps.
 9. Download Google Apps from [http://bit.ly/WvPMHg](dl/gapps-gb-20110828-signed.zip) (will be saved to SD card)
 10. Open z4root.apk, and run "Permanent Root". Process will complete, and device will reboot automatically.
 11. Once rebooted, turn device off again.
-12. On device holdi **Power + Volume Down + End Call** buttons down for 5 seconds.
+12. On device hold **Power + Volume Down + End Call** buttons down for 5 seconds.
 13. Connect device to computer via USB
 14. In Terminal type: `fastboot devices` (you should see some feedback)
 15. Download [ClockworkMod Recovery 3.0.2.4 for IDEOS](dl/recovery-clockwork-3.0.2.4-ideos.img)
