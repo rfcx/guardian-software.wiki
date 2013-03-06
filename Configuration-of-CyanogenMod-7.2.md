@@ -1,5 +1,7 @@
 From clean install of CyanogenMod 7.2, perform the following steps.
 
+NOTE: CPU/Performance settings are only saved when device is Shut Down, not simply rebooted.
+
 * Wireless & networks -> WiFi -> Enable / Connect
 * Wireless & networks -> Bluetooth -> Enable / Pair
 * Wireless & networks -> Mobile Network -> Intl data roaming -> ON
