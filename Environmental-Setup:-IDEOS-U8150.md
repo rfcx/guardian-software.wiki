@@ -23,5 +23,5 @@ From a factory reset IDEOS 8150, perform the following steps.
 21. On device, from recovery mode: Choose: install zip from sdcard -> choose zip from sdcard -> gapps-gb-20110828-signed.zip
 22. On device, from recovery mode: Choose: Advanced -> Fix Permissions
 23. On device, from recovery mode: Choose: reboot system now
-23. Once rebooted, download [http://bit.ly/ZCJMNr](dl/cpuTuner-3.4.2.apk)
+23. Once rebooted, download cpuTuner-3.4.2.apk from [http://bit.ly/ZCJMNr](dl/cpuTuner-3.4.2.apk)
 24. Once rebooted, perform steps from [Configuration for CyanogenMod 7.2](Configuration-of-CyanogenMod-7.2)
