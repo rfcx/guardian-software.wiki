@@ -4,3 +4,4 @@ As this software is designed to also work on older Android hardware, the wiki al
 
 * [Environmental Setup: IDEOS U8150](https://github.com/rfcx/rfcx-src-android/wiki/Environmental-Setup:-IDEOS-U8150)
 * [Configuration of CyanogenMod 7.2](https://github.com/rfcx/rfcx-src-android/wiki/Configuration-of-CyanogenMod-7.2)
+* [Hardware Modification: IDEOS U8150](https://github.com/rfcx/rfcx-src-android/wiki/Hardware-Modification:-IDEOS-U8150)
