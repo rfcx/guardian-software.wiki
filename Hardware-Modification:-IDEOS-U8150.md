@@ -1,0 +1,5 @@
+
+
+Audio port widening
+* Rotary tool: Battery cover -> carve out 0.75 cm hole around audio port
+* Rotary tool: Motherboard back cover -> carve out 0.75 cm hole around audio port (be careful not to harm antenna ribbon)
