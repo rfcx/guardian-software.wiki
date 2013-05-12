@@ -21,7 +21,12 @@ NOTE: CPU/Performance settings are only saved when device is Shut Down, not simp
 * ADWLauncher -> Screen prefs -> Wallpaper scrolling -> OFF
 * ADWLauncher -> to finish...
 
-* CyanogenMod settings -> to finish
+* CyanogenMod settings -> Display settings -> Screen-off animation -> OFF
+* CyanogenMod settings -> Display settings -> Accelerometer rotation -> ONLY 0 degrees
+* CyanogenMod settings -> Input settings -> Long-press home settings -> Show recent... -> OFF
+* CyanogenMod settings -> Input settings -> Haptic feedback tweaks -> Haptic feedback main -> OFF
+* CyanogenMod settings -> Input settings -> Trackball wake -> OFF
+* CyanogenMod settings -> Input settings -> Volume button music control -> OFF
 
 * Sound -> to finish
 
