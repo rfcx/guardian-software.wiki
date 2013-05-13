@@ -16,9 +16,9 @@ NOTE: CPU/Performance settings are only saved when device is Shut Down, not simp
   * Voicemail notifications -> OFF
 
 * Date & time settings
-* * Automatic -> ON
-* * Use 24-hour format -> ON
-* * Select date format -> 31/12/20XX
+  * Automatic -> ON
+  * Use 24-hour format -> ON
+  * Select date format -> 31/12/20XX
 
 * ADWLauncher
   * Screen prefs -> Wallpaper scrolling -> OFF
