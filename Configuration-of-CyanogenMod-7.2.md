@@ -1,6 +1,13 @@
-From clean install of CyanogenMod 7.2, perform the following steps.
+From clean install of CyanogenMod 7.2, and after cpuTuner install, perform the following steps.
 
-NOTE: CPU/Performance settings are only saved when device is Shut Down, not simply rebooted.
+1. Open CPUTuner
+2. Grant root access
+3. Superuser Request -> Allow
+4. Choose configuration -> Sophisticated
+5. Choose experience level -> Power User -> Save
+6. Close CPUTuner
+7. From ADB
+`adb shell sqlite3 /data/data/ch.amana.android.cputuner/databases/cputuner "INSERT INTO cpuProfiles VALUES (7, 'RfCx', 'conservative', 122880, 30720, 2, 0, 2, 1, 98, 90, 2, 3, 0, '', 1000, 0, 0); UPDATE triggers SET screenOffProfileId=7, batteryProfileId=7, powerProfileId=7, callInProgressProfileId=7, screenLockedProfileId=7;"`
 
 * Wireless & networks
   * WiFi -> Enable / Connect
