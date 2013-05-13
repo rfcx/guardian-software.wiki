@@ -43,22 +43,29 @@ NOTE: CPU/Performance settings are only saved when device is Shut Down, not simp
     * — Screen-off animation -> OFF
     * — Accelerometer rotation -> ONLY 0 degrees
   * Input settings
-    * — Long-press home settings -> Show recent... -> OFF
-    * — Haptic feedback tweaks -> Haptic feedback main -> OFF
+    * — Long-press home settings
+    * — — Show recent... -> OFF
+    * — Haptic feedback tweaks
+    * — — Haptic feedback main -> OFF
     * — Trackball wake -> OFF
     * — Volume button music control -> OFF
   * Interface
-    * — Notification power widget -> Notification... -> OFF
-    * — Status bar tweaks -> Show clock -> OFF
-    * — Status bar tweaks -> Battery status style -> Percentage
+    * — Notification power widget
+    * — — Notification... -> OFF
+    * — Status bar tweaks
+    * — — Show clock -> OFF
+    * — — Battery status style -> Percentage
     * — Overscroll effect -> None
   * Lockscreen
-    * — Style options -> Lockscreen style -> Sliding Tab
-    * — Style options -> Incoming call style -> Sliding Tab
-    * — Style options -> Choose background -> Choose color -> Black
-    * — Widget options -> Widget layout -> Hidden
-    * — Widget options -> Music controls -> Lockscreen... -> OFF
-    * — Delay & Timeout -> Screen timeout delay -> Immediately
+    * — Style options
+    * — — Lockscreen style -> Sliding Tab
+    * — — Incoming call style -> Sliding Tab
+    * — — Choose background -> Choose color -> Black
+    * — Widget options
+    * — — Widget layout -> Hidden
+    * — — Music controls -> Lockscreen... -> OFF
+    * — Delay & Timeout
+    * — — Screen timeout delay -> Immediately
   * Sound
     * — Notification focus -> OFF
     * — Silent state -> ON
