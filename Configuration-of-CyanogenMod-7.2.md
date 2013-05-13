@@ -2,31 +2,35 @@ From clean install of CyanogenMod 7.2, perform the following steps.
 
 NOTE: CPU/Performance settings are only saved when device is Shut Down, not simply rebooted.
 
-* Wireless & networks -> WiFi -> Enable / Connect
-* Wireless & networks -> Bluetooth -> Enable / Pair
-* Wireless & networks -> Mobile Network -> Intl data roaming -> ON
-* Wireless & networks -> Mobile Network -> Natl data roaming -> ON
-* Wireless & networks -> Mobile Network -> Use only 2G networks -> ON
+* Wireless & networks
+* * WiFi -> Enable / Connect
+* * Bluetooth -> Enable / Pair
+* * Mobile Network -> Intl data roaming -> ON
+* * Mobile Network -> Natl data roaming -> ON
+* * Mobile Network -> Use only 2G networks -> ON
 
-* Call settings -> Vibrate on answer -> OFF
-* Call settings -> Vibrate on hangup -> OFF
-* Call settings -> Missed call LED notify -> OFF
-* Call settings -> Voicemail notifications -> OFF
+* Call settings
+* * Vibrate on answer -> OFF
+* * Vibrate on hangup -> OFF
+* * Missed call LED notify -> OFF
+* * Voicemail notifications -> OFF
 
-* Date & time settings -> Automatic -> ON
-* Date & time settings -> Use 24-hour format -> ON
-* Date & time settings -> Select date format -> 31/12/20XX
+* Date & time settings
+* * Automatic -> ON
+* * Use 24-hour format -> ON
+* * Select date format -> 31/12/20XX
 
-* ADWLauncher -> Screen prefs -> Wallpaper scrolling -> OFF
-* ADWLauncher -> Drawer settings -> Animated Drawer -> OFF
-* ADWLauncher -> Drawer settings -> Fade app labels -> OFF
-* ADWLauncher -> General Behavior -> Sense previews -> OFF
-* ADWLauncher -> General Behavior -> Show notifications -> OFF
-* ADWLauncher -> System Prefs -> Scrolling cache -> Disabled
-* ADWLauncher -> System Prefs -> Home Orientation -> Portrait
-* ADWLauncher -> UI Settings -> Main Dock Style -> 1 Icon
-* ADWLauncher -> UI Settings -> Desktop dots -> OFF
-* ADWLauncher -> UI Settings -> Main Dock Style -> 1 Icon
+* ADWLauncher
+* * Screen prefs -> Wallpaper scrolling -> OFF
+* * Drawer settings -> Animated Drawer -> OFF
+* * Drawer settings -> Fade app labels -> OFF
+* * General Behavior -> Sense previews -> OFF
+* * General Behavior -> Show notifications -> OFF
+* * System Prefs -> Scrolling cache -> Disabled
+* * System Prefs -> Home Orientation -> Portrait
+* * UI Settings -> Main Dock Style -> 1 Icon
+* * UI Settings -> Desktop dots -> OFF
+* * UI Settings -> Main Dock Style -> 1 Icon
 
 * CyanogenMod settings -> Display settings -> Screen-off animation -> OFF
 * CyanogenMod settings -> Display settings -> Accelerometer rotation -> ONLY 0 degrees
