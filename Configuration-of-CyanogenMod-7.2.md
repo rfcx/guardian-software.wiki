@@ -8,7 +8,7 @@ From clean install of CyanogenMod 7.2, and after cpuTuner install, perform the f
 6. Close CPUTuner
 7. From ADB
 `adb shell sqlite3 /data/data/ch.amana.android.cputuner/databases/cputuner "INSERT INTO cpuProfiles VALUES (7, 'RfCx', 'conservative', 122880, 30720, 2, 0, 2, 1, 98, 90, 2, 3, 0, '', 1000, 0, 0); UPDATE triggers SET screenOffProfileId=7, batteryProfileId=7, powerProfileId=7, callInProgressProfileId=7, screenLockedProfileId=7;"`
-8. `wget http://bit.ly/YQeViL; adb push cpuTuner.xml /data/data/ch.amana.android.cputuner/shared_prefs/ch.amana.android.cputuner_preferences.xml; rm cpuTuner.xml;`
+8. `curl -o cpuTuner.xml http://bit.ly/YQeViL; adb push cpuTuner.xml /data/data/ch.amana.android.cputuner/shared_prefs/ch.amana.android.cputuner_preferences.xml; rm cpuTuner.xml;`
 9. `adb reboot`
 
 * Wireless & networks
