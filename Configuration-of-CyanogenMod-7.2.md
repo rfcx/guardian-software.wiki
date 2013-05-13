@@ -72,8 +72,8 @@ From clean install of CyanogenMod 7.2, and after cpuTuner install, perform the f
     * — — Choose background -> Choose color -> Black
     * — Widget options
     * — — Widget layout -> Hidden
-    * — — Music controls -> Lockscreen... -> OFF
-    * — Delay & Timeout
+    * — — Lockscreen music controls -> OFF
+    * — Delay and timeout
     * — — Screen timeout delay -> Immediately
   * Sound
     * — Notification focus -> OFF
