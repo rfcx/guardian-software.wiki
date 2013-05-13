@@ -10,7 +10,7 @@ NOTE: CPU/Performance settings are only saved when device is Shut Down, not simp
 * * Mobile Network -> Use only 2G networks -> ON
 
 * Call settings
-* * Vibrate on answer -> OFF
+  * Vibrate on answer -> OFF
 * * Vibrate on hangup -> OFF
 * * Missed call LED notify -> OFF
 * * Voicemail notifications -> OFF
