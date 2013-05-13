@@ -6,9 +6,9 @@ NOTE: CPU/Performance settings are only saved when device is Shut Down, not simp
   * WiFi -> Enable / Connect
   * Bluetooth -> Enable / Pair
   * Mobile Network
-    * 1. Intl data roaming -> ON
-    * 2. Natl data roaming -> ON
-    * 3. Use only 2G networks -> ON
+    * — Intl data roaming -> ON
+    * — Natl data roaming -> ON
+    * — Use only 2G networks -> ON
 
 * Call settings
   * Vibrate on answer -> OFF
