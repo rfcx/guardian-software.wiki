@@ -61,16 +61,19 @@ NOTE: CPU/Performance settings are only saved when device is Shut Down, not simp
 * Sound -> Low battery sound -> OFF
 * Sound -> Haptic feedback -> OFF
 
-* Profiles -> to finish
+* Profiles -> NO CHANGES
+* Location & security -> NO CHANGES
 
-* Display -> to finish
+* Display -> Brightness -> Automatic brightness -> OFF
+* Display -> Brightness -> Level -> 0
+* Display -> Brightness -> Auto-rotate screen -> OFF
+* Display -> Brightness -> Screen timeout -> 15 seconds
 
-* Location & security -> to finish
+* Applications -> Unknown sources -> ON
+* Applications -> Development -> Android debugging -> ON
+* Applications -> Development -> Debugging notify -> ON
 
-* Applications -> to finish
+* Accounts & sync -> Background data -> OFF
 
-* Accounts & sync -> to finish
-
-* Privacy -> to finish
-
-* Storage -> to finish
+* * Menu -> More -> Wallpaper -> No wallpaper
+* * Menu -> More -> Lock Desktop
