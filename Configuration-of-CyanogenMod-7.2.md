@@ -23,55 +23,55 @@ NOTE: CPU/Performance settings are only saved when device is Shut Down, not simp
 
 * ADWLauncher
   * Screen prefs
-    * Wallpaper scrolling -> OFF
+    * — Wallpaper scrolling -> OFF
   * Drawer settings
-    * Animated Drawer -> OFF
-    * Fade app labels -> OFF
+    * — Animated Drawer -> OFF
+    * — Fade app labels -> OFF
   * General Behavior
-    * Sense previews -> OFF
-    * Show notifications -> OFF
+    * — Sense previews -> OFF
+    * — Show notifications -> OFF
   * System Prefs
-    * Scrolling cache -> Disabled
-    * Home Orientation -> Portrait
+    * — Scrolling cache -> Disabled
+    * — Home Orientation -> Portrait
   * UI Settings
-    * Main Dock Style -> 1 Icon
-    * Desktop dots -> OFF
-    * Main Dock Style -> 1 Icon
+    * — Main Dock Style -> 1 Icon
+    * — Desktop dots -> OFF
+    * — Main Dock Style -> 1 Icon
 
 * CyanogenMod settings
   * Display settings
-    * Screen-off animation -> OFF
-    * Accelerometer rotation -> ONLY 0 degrees
+    * — Screen-off animation -> OFF
+    * — Accelerometer rotation -> ONLY 0 degrees
   * Input settings
-    * Long-press home settings -> Show recent... -> OFF
-    * Haptic feedback tweaks -> Haptic feedback main -> OFF
-    * Trackball wake -> OFF
-    * Volume button music control -> OFF
+    * — Long-press home settings -> Show recent... -> OFF
+    * — Haptic feedback tweaks -> Haptic feedback main -> OFF
+    * — Trackball wake -> OFF
+    * — Volume button music control -> OFF
   * Interface
-    * Notification power widget -> Notification... -> OFF
-    * Status bar tweaks -> Show clock -> OFF
-    * Status bar tweaks -> Battery status style -> Percentage
-    * Overscroll effect -> None
+    * — Notification power widget -> Notification... -> OFF
+    * — Status bar tweaks -> Show clock -> OFF
+    * — Status bar tweaks -> Battery status style -> Percentage
+    * — Overscroll effect -> None
   * Lockscreen
-    * Style options -> Lockscreen style -> Sliding Tab
-    * Style options -> Incoming call style -> Sliding Tab
-    * Style options -> Choose background -> Choose color -> Black
-    * Widget options -> Widget layout -> Hidden
-    * Widget options -> Music controls -> Lockscreen... -> OFF
-    * Delay & Timeout -> Screen timeout delay -> Immediately
+    * — Style options -> Lockscreen style -> Sliding Tab
+    * — Style options -> Incoming call style -> Sliding Tab
+    * — Style options -> Choose background -> Choose color -> Black
+    * — Widget options -> Widget layout -> Hidden
+    * — Widget options -> Music controls -> Lockscreen... -> OFF
+    * — Delay & Timeout -> Screen timeout delay -> Immediately
   * Sound
-    * Notification focus -> OFF
-    * Silent state -> ON
-    * Vibrate during calls -> OFF
-    * Lock volume keys -> ON
-    * Quiet hours -> TO BE DETERMINED
-    * Mute camera shutter -> ON
+    * — Notification focus -> OFF
+    * — Silent state -> ON
+    * — Vibrate during calls -> OFF
+    * — Lock volume keys -> ON
+    * — Quiet hours -> TO BE DETERMINED
+    * — Mute camera shutter -> ON
   * System
-    * Anonymous statistics -> Enable Reporting -> OFF
+    * — Anonymous statistics -> Enable Reporting -> OFF
   * Performance
-    * Enable surface dithering -> OFF
-    * Disable boot animation -> ON
-    * VM Heap Size -> 48m
+    * — Enable surface dithering -> OFF
+    * — Disable boot animation -> ON
+    * — VM Heap Size -> 48m
 
 * Sound
   * Silent mode -> ON
@@ -85,16 +85,16 @@ NOTE: CPU/Performance settings are only saved when device is Shut Down, not simp
 
 * Display
   * Brightness
-    * Automatic brightness -> OFF
-    * Level -> 0
-    * Auto-rotate screen -> OFF
-    * Screen timeout -> 15 seconds
+    * — Automatic brightness -> OFF
+    * — Level -> 0
+    * — Auto-rotate screen -> OFF
+    * — Screen timeout -> 15 seconds
 
 * Applications
   * Unknown sources -> ON
   * Development
-    * Android debugging -> ON
-    * Debugging notify -> ON
+    * — Android debugging -> ON
+    * — Debugging notify -> ON
 
 * Accounts & sync
   * Background data -> OFF
