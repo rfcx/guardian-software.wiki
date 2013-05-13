@@ -3,17 +3,17 @@ From clean install of CyanogenMod 7.2, perform the following steps.
 NOTE: CPU/Performance settings are only saved when device is Shut Down, not simply rebooted.
 
 * Wireless & networks
-* * WiFi -> Enable / Connect
-* * Bluetooth -> Enable / Pair
-* * Mobile Network -> Intl data roaming -> ON
-* * Mobile Network -> Natl data roaming -> ON
-* * Mobile Network -> Use only 2G networks -> ON
+  * WiFi -> Enable / Connect
+  * Bluetooth -> Enable / Pair
+  * Mobile Network -> Intl data roaming -> ON
+  * Mobile Network -> Natl data roaming -> ON
+  * Mobile Network -> Use only 2G networks -> ON
 
 * Call settings
   * Vibrate on answer -> OFF
-* * Vibrate on hangup -> OFF
-* * Missed call LED notify -> OFF
-* * Voicemail notifications -> OFF
+  * Vibrate on hangup -> OFF
+  * Missed call LED notify -> OFF
+  * Voicemail notifications -> OFF
 
 * Date & time settings
 * * Automatic -> ON
@@ -21,16 +21,16 @@ NOTE: CPU/Performance settings are only saved when device is Shut Down, not simp
 * * Select date format -> 31/12/20XX
 
 * ADWLauncher
-* * Screen prefs -> Wallpaper scrolling -> OFF
-* * Drawer settings -> Animated Drawer -> OFF
-* * Drawer settings -> Fade app labels -> OFF
-* * General Behavior -> Sense previews -> OFF
-* * General Behavior -> Show notifications -> OFF
-* * System Prefs -> Scrolling cache -> Disabled
-* * System Prefs -> Home Orientation -> Portrait
-* * UI Settings -> Main Dock Style -> 1 Icon
-* * UI Settings -> Desktop dots -> OFF
-* * UI Settings -> Main Dock Style -> 1 Icon
+  * Screen prefs -> Wallpaper scrolling -> OFF
+  * Drawer settings -> Animated Drawer -> OFF
+  * Drawer settings -> Fade app labels -> OFF
+  * General Behavior -> Sense previews -> OFF
+  * General Behavior -> Show notifications -> OFF
+  * System Prefs -> Scrolling cache -> Disabled
+  * System Prefs -> Home Orientation -> Portrait
+  * UI Settings -> Main Dock Style -> 1 Icon
+  * UI Settings -> Desktop dots -> OFF
+  * UI Settings -> Main Dock Style -> 1 Icon
 
 * CyanogenMod settings -> Display settings -> Screen-off animation -> OFF
 * CyanogenMod settings -> Display settings -> Accelerometer rotation -> ONLY 0 degrees
