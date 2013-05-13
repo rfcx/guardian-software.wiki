@@ -32,52 +32,58 @@ NOTE: CPU/Performance settings are only saved when device is Shut Down, not simp
   * UI Settings -> Desktop dots -> OFF
   * UI Settings -> Main Dock Style -> 1 Icon
 
-* CyanogenMod settings -> Display settings -> Screen-off animation -> OFF
-* CyanogenMod settings -> Display settings -> Accelerometer rotation -> ONLY 0 degrees
-* CyanogenMod settings -> Input settings -> Long-press home settings -> Show recent... -> OFF
-* CyanogenMod settings -> Input settings -> Haptic feedback tweaks -> Haptic feedback main -> OFF
-* CyanogenMod settings -> Input settings -> Trackball wake -> OFF
-* CyanogenMod settings -> Input settings -> Volume button music control -> OFF
-* CyanogenMod settings -> Interface -> Notification power widget -> Notification... -> OFF
-* CyanogenMod settings -> Interface -> Status bar tweaks -> Show clock -> OFF
-* CyanogenMod settings -> Interface -> Status bar tweaks -> Battery status style -> Percentage
-* CyanogenMod settings -> Interface -> Overscroll effect -> None
-* CyanogenMod settings -> Lockscreen -> Style options -> Lockscreen style -> Sliding Tab
-* CyanogenMod settings -> Lockscreen -> Style options -> Incoming call style -> Sliding Tab
-* CyanogenMod settings -> Lockscreen -> Style options -> Choose background -> Choose color -> Black
-* CyanogenMod settings -> Lockscreen -> Widget options -> Widget layout -> Hidden
-* CyanogenMod settings -> Lockscreen -> Widget options -> Music controls -> Lockscreen... -> OFF
-* CyanogenMod settings -> Lockscreen -> Delay & Timeout -> Screen timeout delay -> Immediately
-* CyanogenMod settings -> Sound -> Notification focus -> OFF
-* CyanogenMod settings -> Sound -> Silent state -> ON
-* CyanogenMod settings -> Sound -> Vibrate during calls -> OFF
-* CyanogenMod settings -> Sound -> Lock volume keys -> ON
-* CyanogenMod settings -> Sound -> Quiet hours -> TO BE DETERMINED
-* CyanogenMod settings -> Sound -> Mute camera shutter -> ON
-* CyanogenMod settings -> System -> Anonymous statistics -> Enable Reporting -> OFF
-* CyanogenMod settings -> Performance -> Enable surface dithering -> OFF
-* CyanogenMod settings -> Performance -> Disable boot animation -> ON
-* CyanogenMod settings -> Performance -> VM Heap Size -> 48m
+* CyanogenMod settings
+  * Display settings -> Screen-off animation -> OFF
+  * Display settings -> Accelerometer rotation -> ONLY 0 degrees
+  * Input settings -> Long-press home settings -> Show recent... -> OFF
+  * Input settings -> Haptic feedback tweaks -> Haptic feedback main -> OFF
+  * Input settings -> Trackball wake -> OFF
+  * Input settings -> Volume button music control -> OFF
+  * Interface -> Notification power widget -> Notification... -> OFF
+  * Interface -> Status bar tweaks -> Show clock -> OFF
+  * Interface -> Status bar tweaks -> Battery status style -> Percentage
+  * Interface -> Overscroll effect -> None
+  * Lockscreen -> Style options -> Lockscreen style -> Sliding Tab
+  * Lockscreen -> Style options -> Incoming call style -> Sliding Tab
+  * Lockscreen -> Style options -> Choose background -> Choose color -> Black
+  * Lockscreen -> Widget options -> Widget layout -> Hidden
+  * Lockscreen -> Widget options -> Music controls -> Lockscreen... -> OFF
+  * Lockscreen -> Delay & Timeout -> Screen timeout delay -> Immediately
+  * Sound -> Notification focus -> OFF
+  * Sound -> Silent state -> ON
+  * Sound -> Vibrate during calls -> OFF
+  * Sound -> Lock volume keys -> ON
+  * Sound -> Quiet hours -> TO BE DETERMINED
+  * Sound -> Mute camera shutter -> ON
+  * System -> Anonymous statistics -> Enable Reporting -> OFF
+  * Performance -> Enable surface dithering -> OFF
+  * Performance -> Disable boot animation -> ON
+  * Performance -> VM Heap Size -> 48m
 
-* Sound -> Silent mode -> ON
-* Sound -> Vibrate -> Never
-* Sound -> Audible touch tones -> OFF
-* Sound -> Low battery sound -> OFF
-* Sound -> Haptic feedback -> OFF
+* Sound
+  * Silent mode -> ON
+  * Vibrate -> Never
+  * Audible touch tones -> OFF
+  * Low battery sound -> OFF
+  * Haptic feedback -> OFF
 
 * Profiles -> NO CHANGES
 * Location & security -> NO CHANGES
 
-* Display -> Brightness -> Automatic brightness -> OFF
-* Display -> Brightness -> Level -> 0
-* Display -> Brightness -> Auto-rotate screen -> OFF
-* Display -> Brightness -> Screen timeout -> 15 seconds
+* Display
+  * Brightness -> Automatic brightness -> OFF
+  * Brightness -> Level -> 0
+  * Brightness -> Auto-rotate screen -> OFF
+  * Brightness -> Screen timeout -> 15 seconds
 
-* Applications -> Unknown sources -> ON
-* Applications -> Development -> Android debugging -> ON
-* Applications -> Development -> Debugging notify -> ON
+* Applications
+  * Unknown sources -> ON
+  * Development -> Android debugging -> ON
+  * Development -> Debugging notify -> ON
 
-* Accounts & sync -> Background data -> OFF
+* Accounts & sync
+  * Background data -> OFF
 
-* * Menu -> More -> Wallpaper -> No wallpaper
-* * Menu -> More -> Lock Desktop
+* Menu
+  * More -> Wallpaper -> No wallpaper
+  * More -> Lock Desktop
