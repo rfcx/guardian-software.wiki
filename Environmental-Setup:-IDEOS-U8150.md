@@ -18,10 +18,10 @@ From a factory reset IDEOS 8150, perform the following steps.
 16. Type: `fastboot flash recovery recovery-clockwork-3.0.2.4-ideos.img`
 17. When complete, type: `fastboot reboot`
 18. Once rebooted, type: `adb reboot recovery`
-19. On device, from recovery mode: Choose: wipe cache partition
-20. On device, from recovery mode: Choose: install zip from sdcard -> choose zip from sdcard -> cm-7.2.0-u8150.zip
-21. On device, from recovery mode: Choose: install zip from sdcard -> choose zip from sdcard -> gapps-gb-20110828-signed.zip
-22. On device, from recovery mode: Choose: Advanced -> Fix Permissions
-23. On device, from recovery mode: Choose: reboot system now
+19. On device, from recovery mode
+    * Choose: wipe cache partition
+    * Choose: install zip from sdcard -> choose zip from sdcard -> cm-7.2.0-u8150.zip
+    * Choose: Advanced -> Fix Permissions
+    * Choose: reboot system now
 24. Once rebooted, download cpuTuner-3.4.2.apk from [http://bit.ly/ZCJMNr](dl/cpuTuner-3.4.2.apk)
 25. Once rebooted, perform steps from [Configuration for CyanogenMod 7.2](Configuration-of-CyanogenMod-7.2)
