@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+<string name="prefKeyConfiguration">Extreme</string>
+<string name="prefKeyCalcPowerUsageType">3</string>
+<string name="prefKeyUnitSystem">1</string>
+<string name="prefKeyUserLevel">3</string>
+<int name="prefKeyMinFreqDefault" value="30720" />
+<string name="prefKeyMinFreq">30720</string>
+<int name="prefKeyMaxFreqDefault" value="122880" />
+<string name="prefKeyMaxFreq">122880</string>
+<boolean name="prefKeyEnableProfiles" value="true" />
+<long name="prefKeyLastBoot" value="1363225391032" />
+<boolean name="prefKeySaveConfigOnSwitch" value="false" />
+<string name="prefKeyStatusbarAddToChoice">0</string>
+<boolean name="prefKeyUserLevelSet" value="true" />
+</map>
