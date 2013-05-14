@@ -96,11 +96,6 @@ From clean install of CyanogenMod 7.2, and after cpuTuner install, perform the f
     * — Auto-rotate screen -> **OFF**
     * — Screen timeout -> **15 seconds**
 
-* Date & time settings
-  * Automatic -> **ON**
-  * Use 24-hour format -> **ON**
-  * Select date format -> **31/12/20XX**
-
 * Applications
   * Unknown sources -> **ON**
   * Development
@@ -109,6 +104,13 @@ From clean install of CyanogenMod 7.2, and after cpuTuner install, perform the f
 
 * Accounts & sync
   * Background data -> **OFF**
+
+* Date & time
+  * Automatic -> **ON**
+  * Use 24-hour format -> **ON**
+  * Select date format -> **31/12/20XX**
+
+***
 
 * Menu
   * More -> Wallpaper -> **No wallpaper**
