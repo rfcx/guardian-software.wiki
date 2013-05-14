@@ -25,45 +25,45 @@ From clean install of CyanogenMod 7.2, and after cpuTuner install, perform the f
 
 ### CyanogenMod settings
 * Display settings
-  * --> Screen-off animation --> **OFF**
-  * --> Accelerometer rotation --> 0 degrees **ONLY**
+  * Screen-off animation - > **OFF**
+  * Accelerometer rotation - > 0 degrees **ONLY**
 * Input settings
-  * --> Long-press home settings
-  * - - --> Show recent apps title --> **OFF**
-  * --> Haptic feedback tweaks
-  * - - --> Haptic feedback main --> **OFF**
-  * --> Trackball wake --> **OFF**
-  * --> Volume button music control --> **OFF**
+  * Long-press home settings
+  * - - Show recent apps title - > **OFF**
+  * Haptic feedback tweaks
+  * - - Haptic feedback main - > **OFF**
+  * Trackball wake - > **OFF**
+  * Volume button music control - > **OFF**
 * Interface
-  * — Notification power widget
-  * — — Notification power widget -> **OFF**
-  * — Status bar tweaks
-  * — — Show clock -> **OFF**
-  * — — Battery status style -> **Percentage**
-  * — Overscroll effect -> **None**
+  * Notification power widget
+  * — - Notification power widget - > **OFF**
+  * Status bar tweaks
+  * — - Show clock - > **OFF**
+  * — - Battery status style - > **Percentage**
+  * Overscroll effect - > **None**
 * Lockscreen
-  * — Style options
-  * — — Lockscreen style -> **Sliding Tab**
-  * — — Incoming call style -> **Sliding Tab**
-  * — — Choose background -> Choose color -> **Black**
-  * — Widget options
-  * — — Widget layout -> **Hidden**
-  * — — Lockscreen music controls -> **OFF**
-  * — Delay and timeout
-  * — — Screen timeout delay -> **Immediately**
+  * Style options
+  * — — Lockscreen style - > **Sliding Tab**
+  * — — Incoming call style - > **Sliding Tab**
+  * — — Choose background - > Choose color - > **Black**
+  * Widget options
+  * — — Widget layout - > **Hidden**
+  * — — Lockscreen music controls - > **OFF**
+  * Delay and timeout
+  * — — Screen timeout delay - > **Immediately**
 * Sound
-  * — Notification focus -> **OFF**
-  * — Silent state -> **ON**
-  * — Vibrate during calls -> **OFF**
-  * — Lock volume keys -> **ON**
-  * **— Quiet hours -> TO BE DETERMINED**
-  * — Mute camera shutter -> **ON**
+  * Notification focus - > **OFF**
+  * Silent state - > **ON**
+  * Vibrate during calls - > **OFF**
+  * Lock volume keys - > **ON**
+  * - - Quiet hours - > TO BE DETERMINED**
+  * Mute camera shutter - > **ON**
 * System
-  * — Anonymous statistics -> Enable Reporting -> **OFF**
+  * Anonymous statistics - > Enable Reporting - > **OFF**
 * Performance
-  * — Enable surface dithering -> **OFF**
-  * — Disable boot animation -> **ON**
-  * — VM Heap Size -> **48m**
+  * Enable surface dithering - > **OFF**
+  * Disable boot animation - > **ON**
+  * VM Heap Size - > **48m**
 
 * ADWLauncher
   * Screen prefs
