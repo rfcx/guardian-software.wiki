@@ -12,109 +12,103 @@ From clean install of CyanogenMod 7.2, and after cpuTuner install, perform the f
 9. `adb reboot`
 
 * Wireless & networks
-  * WiFi -> Enable / Connect
-  * Bluetooth -> Enable / Pair
   * Mobile Network
-    * — Intl data roaming -> ON
-    * — Natl data roaming -> ON
-    * — Use only 2G networks -> ON
+    * — Intl data roaming -> **ON**
+    * — Natl data roaming -> **ON**
+    * — Use only 2G networks -> **ON**
 
 * Call settings
-  * Vibrate on answer -> OFF
-  * Vibrate on hangup -> OFF
-  * Missed call LED notify -> OFF
-  * Voicemail notifications -> OFF
+  * Vibrate on answer -> **OFF**
+  * Vibrate on hangup -> **OFF**
+  * Missed call LED notify -> **OFF**
+  * Voicemail notifications -> **OFF**
 
 * Date & time settings
-  * Automatic -> ON
-  * Use 24-hour format -> ON
-  * Select date format -> 31/12/20XX
+  * Automatic -> **ON**
+  * Use 24-hour format -> **ON**
+  * Select date format -> **31/12/20XX**
 
 * ADWLauncher
   * Screen prefs
-    * — Wallpaper scrolling -> OFF
+    * — Wallpaper scrolling -> **OFF**
   * Drawer settings
-    * — Animated Drawer -> OFF
-    * — Fade app labels -> OFF
+    * — Animated Drawer -> **OFF**
+    * — Fade app labels -> **OFF**
   * General Behavior
-    * — Sense previews -> OFF
-    * — Show notifications -> OFF
+    * — Sense previews -> **OFF**
+    * — Show notifications -> **OFF**
   * System Prefs
-    * — Scrolling cache -> Disabled
-    * — Home Orientation -> Portrait
+    * — Scrolling cache -> **Disabled**
+    * — Home Orientation -> **Portrait**
   * UI Settings
-    * — Main Dock Style -> 1 Icon
-    * — Desktop dots -> OFF
-    * — Main Dock Style -> 1 Icon
+    * — Main Dock Style -> **1 Icon**
+    * — Desktop dots -> **OFF**
 
 * CyanogenMod settings
   * Display settings
-    * — Screen-off animation -> OFF
-    * — Accelerometer rotation -> ONLY 0 degrees
+    * — Screen-off animation -> **OFF**
+    * — Accelerometer rotation -> 0 degrees **ONLY**
   * Input settings
     * — Long-press home settings
-    * — — Show recent... -> OFF
+    * — — Show recent apps title -> **OFF**
     * — Haptic feedback tweaks
-    * — — Haptic feedback main -> OFF
-    * — Trackball wake -> OFF
-    * — Volume button music control -> OFF
+    * — — Haptic feedback main -> **OFF**
+    * — Trackball wake -> **OFF**
+    * — Volume button music control -> **OFF**
   * Interface
     * — Notification power widget
-    * — — Notification... -> OFF
+    * — — Notification power widget -> **OFF**
     * — Status bar tweaks
-    * — — Show clock -> OFF
-    * — — Battery status style -> Percentage
-    * — Overscroll effect -> None
+    * — — Show clock -> **OFF**
+    * — — Battery status style -> **Percentage**
+    * — Overscroll effect -> **None**
   * Lockscreen
     * — Style options
-    * — — Lockscreen style -> Sliding Tab
-    * — — Incoming call style -> Sliding Tab
-    * — — Choose background -> Choose color -> Black
+    * — — Lockscreen style -> **Sliding Tab**
+    * — — Incoming call style -> **Sliding Tab**
+    * — — Choose background -> Choose color -> **Black**
     * — Widget options
-    * — — Widget layout -> Hidden
-    * — — Lockscreen music controls -> OFF
+    * — — Widget layout -> **Hidden**
+    * — — Lockscreen music controls -> **OFF**
     * — Delay and timeout
-    * — — Screen timeout delay -> Immediately
+    * — — Screen timeout delay -> **Immediately**
   * Sound
-    * — Notification focus -> OFF
-    * — Silent state -> ON
-    * — Vibrate during calls -> OFF
-    * — Lock volume keys -> ON
-    * — Quiet hours -> TO BE DETERMINED
-    * — Mute camera shutter -> ON
+    * — Notification focus -> **OFF**
+    * — Silent state -> **ON**
+    * — Vibrate during calls -> **OFF**
+    * — Lock volume keys -> **ON**
+    * **— Quiet hours -> TO BE DETERMINED**
+    * — Mute camera shutter -> **ON**
   * System
-    * — Anonymous statistics -> Enable Reporting -> OFF
+    * — Anonymous statistics -> Enable Reporting -> **OFF**
   * Performance
-    * — Enable surface dithering -> OFF
-    * — Disable boot animation -> ON
-    * — VM Heap Size -> 48m
+    * — Enable surface dithering -> **OFF**
+    * — Disable boot animation -> **ON**
+    * — VM Heap Size -> **48m**
 
 * Sound
-  * Silent mode -> ON
-  * Vibrate -> Never
-  * Audible touch tones -> OFF
-  * Low battery sound -> OFF
-  * Haptic feedback -> OFF
-
-* Profiles -> NO CHANGES
-* Location & security -> NO CHANGES
+  * Silent mode -> **ON**
+  * Vibrate -> **Never**
+  * Audible touch tones -> **OFF**
+  * Low battery sound -> **OFF**
+  * Haptic feedback -> **OFF**
 
 * Display
   * Brightness
-    * — Automatic brightness -> OFF
-    * — Level -> 0
-    * — Auto-rotate screen -> OFF
-    * — Screen timeout -> 15 seconds
+    * — Automatic brightness -> **OFF**
+    * — Level -> **0**
+    * — Auto-rotate screen -> **OFF**
+    * — Screen timeout -> **15 seconds**
 
 * Applications
-  * Unknown sources -> ON
+  * Unknown sources -> **ON**
   * Development
-    * — Android debugging -> ON
-    * — Debugging notify -> ON
+    * — Android debugging -> **ON**
+    * — Debugging notify -> **OFF**
 
 * Accounts & sync
-  * Background data -> OFF
+  * Background data -> **OFF**
 
 * Menu
-  * More -> Wallpaper -> No wallpaper
-  * More -> Lock Desktop
+  * More -> Wallpaper -> **No wallpaper**
+  * More -> **Lock Desktop**
