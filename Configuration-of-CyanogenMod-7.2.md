@@ -13,27 +13,27 @@ From clean install of CyanogenMod 7.2, and after cpuTuner install, perform the f
 
 * Wireless & networks
   * Mobile Network
-    * — Intl data roaming -> **ON**
-    * — Natl data roaming -> **ON**
-    * — Use only 2G networks -> **ON**
+    * --> Intl data roaming --> **ON**
+    * --> Natl data roaming --> **ON**
+    * --> Use only 2G networks --> **ON**
 
 * Call settings
-  * Vibrate on answer -> **OFF**
-  * Vibrate on hangup -> **OFF**
-  * Missed call LED notify -> **OFF**
-  * Voicemail notifications -> **OFF**
+  * Vibrate on answer --> **OFF**
+  * Vibrate on hangup --> **OFF**
+  * Missed call LED notify --> **OFF**
+  * Voicemail notifications --> **OFF**
 
 * CyanogenMod settings
   * Display settings
-    * — Screen-off animation -> **OFF**
-    * — Accelerometer rotation -> 0 degrees **ONLY**
+    * --> Screen-off animation --> **OFF**
+    * --> Accelerometer rotation --> 0 degrees **ONLY**
   * Input settings
-    * — Long-press home settings
-    * — — Show recent apps title -> **OFF**
-    * — Haptic feedback tweaks
-    * — — Haptic feedback main -> **OFF**
-    * — Trackball wake -> **OFF**
-    * — Volume button music control -> **OFF**
+    * --> Long-press home settings
+    * --> --> Show recent apps title --> **OFF**
+    * --> Haptic feedback tweaks
+    * --> --> Haptic feedback main --> **OFF**
+    * --> Trackball wake --> **OFF**
+    * --> Volume button music control --> **OFF**
   * Interface
     * — Notification power widget
     * — — Notification power widget -> **OFF**
