@@ -36,21 +36,21 @@ From clean install of CyanogenMod 7.2, and after cpuTuner install, perform the f
   * Volume button music control - > **OFF**
 * Interface
   * Notification power widget
-  * — - Notification power widget - > **OFF**
+  * - - Notification power widget - > **OFF**
   * Status bar tweaks
-  * — - Show clock - > **OFF**
-  * — - Battery status style - > **Percentage**
+  * - - Show clock - > **OFF**
+  * - - Battery status style - > **Percentage**
   * Overscroll effect - > **None**
 * Lockscreen
   * Style options
-  * — — Lockscreen style - > **Sliding Tab**
-  * — — Incoming call style - > **Sliding Tab**
-  * — — Choose background - > Choose color - > **Black**
+  * - - Lockscreen style - > **Sliding Tab**
+  * - - Incoming call style - > **Sliding Tab**
+  * - - Choose background - > Choose color - > **Black**
   * Widget options
-  * — — Widget layout - > **Hidden**
-  * — — Lockscreen music controls - > **OFF**
+  * - - Widget layout - > **Hidden**
+  * - - Lockscreen music controls - > **OFF**
   * Delay and timeout
-  * — — Screen timeout delay - > **Immediately**
+  * - - Screen timeout delay - > **Immediately**
 * Sound
   * Notification focus - > **OFF**
   * Silent state - > **ON**
@@ -62,24 +62,24 @@ From clean install of CyanogenMod 7.2, and after cpuTuner install, perform the f
   * Anonymous statistics - > Enable Reporting - > **OFF**
 * Performance
   * Enable surface dithering - > **OFF**
-  * Disable boot animation - > **ON**
-  * VM Heap Size - > **48m**
+  * Disable boot animation -> **ON**
+  * VM Heap Size -> **48m**
 
 * ADWLauncher
   * Screen prefs
-    * — Wallpaper scrolling -> **OFF**
+    * - Wallpaper scrolling -> **OFF**
   * Drawer settings
-    * — Animated Drawer -> **OFF**
-    * — Fade app labels -> **OFF**
+    * - Animated Drawer -> **OFF**
+    * - Fade app labels -> **OFF**
   * General Behavior
-    * — Sense previews -> **OFF**
-    * — Show notifications -> **OFF**
+    * - Sense previews -> **OFF**
+    * - Show notifications -> **OFF**
   * System Prefs
-    * — Scrolling cache -> **Disabled**
-    * — Home Orientation -> **Portrait**
+    * - Scrolling cache -> **Disabled**
+    * - Home Orientation -> **Portrait**
   * UI Settings
-    * — Main Dock Style -> **1 Icon**
-    * — Desktop dots -> **OFF**
+    * - Main Dock Style -> **1 Icon**
+    * - Desktop dots -> **OFF**
 
 
 * Sound
@@ -91,15 +91,15 @@ From clean install of CyanogenMod 7.2, and after cpuTuner install, perform the f
 
 * Display
   * Brightness
-    * — Automatic brightness -> **OFF**
-    * — Level -> **0**
-    * — Auto-rotate screen -> **OFF**
-    * — Screen timeout -> **15 seconds**
+    * - Automatic brightness -> **OFF**
+    * - Level -> **0**
+    * - Auto-rotate screen -> **OFF**
+    * - Screen timeout -> **15 seconds**
 
 * Applications
   * Unknown sources -> **ON**
   * Development
-    * — Android debugging -> **ON**
+    * - Android debugging -> **ON**
     * — Debugging notify -> **OFF**
 
 * Accounts & sync
