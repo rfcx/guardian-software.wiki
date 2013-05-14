@@ -16,7 +16,8 @@ From clean install of CyanogenMod 7.2, and after cpuTuner install, perform the f
   * Intl data roaming - > **ON**
   * Natl data roaming - > **ON**
   * Use only 2G networks - > **ON**
-* Call settings
+
+### Call settings
   * Vibrate on answer - > **OFF**
   * Vibrate on hangup - > **OFF**
   * Missed call LED notify - > **OFF**
