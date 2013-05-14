@@ -13,15 +13,14 @@ From clean install of CyanogenMod 7.2, and after cpuTuner install, perform the f
 
 ### Wireless & networks
 * Mobile Network
-  * - - Intl data roaming --> **ON**
-  * - - Natl data roaming --> **ON**
-  * - - Use only 2G networks --> **ON**
-
+  * Intl data roaming - > **ON**
+  * Natl data roaming - > **ON**
+  * Use only 2G networks - > **ON**
 * Call settings
-  * Vibrate on answer --> **OFF**
-  * Vibrate on hangup --> **OFF**
-  * Missed call LED notify --> **OFF**
-  * Voicemail notifications --> **OFF**
+  * Vibrate on answer - > **OFF**
+  * Vibrate on hangup - > **OFF**
+  * Missed call LED notify - > **OFF**
+  * Voicemail notifications - > **OFF**
 
 * CyanogenMod settings
   * Display settings
