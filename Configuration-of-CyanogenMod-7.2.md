@@ -56,62 +56,62 @@ From clean install of CyanogenMod 7.2, and after cpuTuner install, perform the f
   * Silent state - > **ON**
   * Vibrate during calls - > **OFF**
   * Lock volume keys - > **ON**
-  * - - Quiet hours - > TO BE DETERMINED**
+  * - - Quiet hours - > **TO BE DETERMINED**
   * Mute camera shutter - > **ON**
 * System
   * Anonymous statistics - > Enable Reporting - > **OFF**
 * Performance
   * Enable surface dithering - > **OFF**
-  * Disable boot animation -> **ON**
-  * VM Heap Size -> **48m**
+  * Disable boot animation - > **ON**
+  * VM Heap Size - > **48m**
 
-* ADWLauncher
-  * Screen prefs
-    * - Wallpaper scrolling -> **OFF**
-  * Drawer settings
-    * - Animated Drawer -> **OFF**
-    * - Fade app labels -> **OFF**
-  * General Behavior
-    * - Sense previews -> **OFF**
-    * - Show notifications -> **OFF**
-  * System Prefs
-    * - Scrolling cache -> **Disabled**
-    * - Home Orientation -> **Portrait**
-  * UI Settings
-    * - Main Dock Style -> **1 Icon**
-    * - Desktop dots -> **OFF**
+### ADWLauncher
+* Screen prefs
+  * Wallpaper scrolling - > **OFF**
+* Drawer settings
+  * Animated Drawer - > **OFF**
+  * Fade app labels - > **OFF**
+* General Behavior
+  * Sense previews - > **OFF**
+  * Show notifications - > **OFF**
+* System Prefs
+  * Scrolling cache - > **Disabled**
+  * Home Orientation - > **Portrait**
+* UI Settings
+  * Main Dock Style - > **1 Icon**
+  * Desktop dots - > **OFF**
 
 
-* Sound
-  * Silent mode -> **ON**
-  * Vibrate -> **Never**
-  * Audible touch tones -> **OFF**
-  * Low battery sound -> **OFF**
-  * Haptic feedback -> **OFF**
+### Sound
+* Silent mode - > **ON**
+* Vibrate - > **Never**
+* Audible touch tones - > **OFF**
+* Low battery sound - > **OFF**
+* Haptic feedback - > **OFF**
 
-* Display
-  * Brightness
-    * - Automatic brightness -> **OFF**
-    * - Level -> **0**
-    * - Auto-rotate screen -> **OFF**
-    * - Screen timeout -> **15 seconds**
+### Display
+* Brightness
+  * Automatic brightness - > **OFF**
+  * Level - > **0**
+  * Auto-rotate screen - > **OFF**
+  * Screen timeout - > **15 seconds**
 
-* Applications
-  * Unknown sources -> **ON**
-  * Development
-    * - Android debugging -> **ON**
-    * — Debugging notify -> **OFF**
+### Applications
+* Unknown sources - > **ON**
+* Development
+  * Android debugging - > **ON**
+  * Debugging notify - > **OFF**
 
-* Accounts & sync
-  * Background data -> **OFF**
+### Accounts & sync
+* Background data - > **OFF**
 
-* Date & time
-  * Automatic -> **ON**
-  * Use 24-hour format -> **ON**
-  * Select date format -> **31/12/20XX**
+### Date & time
+* Automatic - > **ON**
+* Use 24-hour format - > **ON**
+* Select date format - > **31/12/20XX**
 
 ***
 
-* Menu
-  * More -> Wallpaper -> **No wallpaper**
-  * More -> **Lock Desktop**
+### Menu
+  * More - > Wallpaper - > **No wallpaper**
+  * More - > **Lock Desktop**
