@@ -11,11 +11,11 @@ From clean install of CyanogenMod 7.2, and after cpuTuner install, perform the f
 8. `curl -o cpuTuner.xml http://bit.ly/YQeViL; adb push cpuTuner.xml /data/data/ch.amana.android.cputuner/shared_prefs/ch.amana.android.cputuner_preferences.xml; rm cpuTuner.xml;`
 9. `adb reboot`
 
-* Wireless & networks
-  * Mobile Network
-    * --> Intl data roaming --> **ON**
-    * --> Natl data roaming --> **ON**
-    * --> Use only 2G networks --> **ON**
+Wireless & networks
+* Mobile Network
+  * --> Intl data roaming --> **ON**
+  * --> Natl data roaming --> **ON**
+  * --> Use only 2G networks --> **ON**
 
 * Call settings
   * Vibrate on answer --> **OFF**
