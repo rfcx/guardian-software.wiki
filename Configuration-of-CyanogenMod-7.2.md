@@ -23,27 +23,6 @@ From clean install of CyanogenMod 7.2, and after cpuTuner install, perform the f
   * Missed call LED notify -> **OFF**
   * Voicemail notifications -> **OFF**
 
-* Date & time settings
-  * Automatic -> **ON**
-  * Use 24-hour format -> **ON**
-  * Select date format -> **31/12/20XX**
-
-* ADWLauncher
-  * Screen prefs
-    * — Wallpaper scrolling -> **OFF**
-  * Drawer settings
-    * — Animated Drawer -> **OFF**
-    * — Fade app labels -> **OFF**
-  * General Behavior
-    * — Sense previews -> **OFF**
-    * — Show notifications -> **OFF**
-  * System Prefs
-    * — Scrolling cache -> **Disabled**
-    * — Home Orientation -> **Portrait**
-  * UI Settings
-    * — Main Dock Style -> **1 Icon**
-    * — Desktop dots -> **OFF**
-
 * CyanogenMod settings
   * Display settings
     * — Screen-off animation -> **OFF**
@@ -86,6 +65,23 @@ From clean install of CyanogenMod 7.2, and after cpuTuner install, perform the f
     * — Disable boot animation -> **ON**
     * — VM Heap Size -> **48m**
 
+* ADWLauncher
+  * Screen prefs
+    * — Wallpaper scrolling -> **OFF**
+  * Drawer settings
+    * — Animated Drawer -> **OFF**
+    * — Fade app labels -> **OFF**
+  * General Behavior
+    * — Sense previews -> **OFF**
+    * — Show notifications -> **OFF**
+  * System Prefs
+    * — Scrolling cache -> **Disabled**
+    * — Home Orientation -> **Portrait**
+  * UI Settings
+    * — Main Dock Style -> **1 Icon**
+    * — Desktop dots -> **OFF**
+
+
 * Sound
   * Silent mode -> **ON**
   * Vibrate -> **Never**
@@ -99,6 +95,11 @@ From clean install of CyanogenMod 7.2, and after cpuTuner install, perform the f
     * — Level -> **0**
     * — Auto-rotate screen -> **OFF**
     * — Screen timeout -> **15 seconds**
+
+* Date & time settings
+  * Automatic -> **ON**
+  * Use 24-hour format -> **ON**
+  * Select date format -> **31/12/20XX**
 
 * Applications
   * Unknown sources -> **ON**
