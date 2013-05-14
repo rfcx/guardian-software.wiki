@@ -29,9 +29,9 @@ From clean install of CyanogenMod 7.2, and after cpuTuner install, perform the f
     * --> Accelerometer rotation --> 0 degrees **ONLY**
   * Input settings
     * --> Long-press home settings
-    * --> --> Show recent apps title --> **OFF**
+    *     --> Show recent apps title --> **OFF**
     * --> Haptic feedback tweaks
-    * --> --> Haptic feedback main --> **OFF**
+    *     --> Haptic feedback main --> **OFF**
     * --> Trackball wake --> **OFF**
     * --> Volume button music control --> **OFF**
   * Interface
