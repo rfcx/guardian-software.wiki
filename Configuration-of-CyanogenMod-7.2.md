@@ -1,4 +1,4 @@
-From clean install of CyanogenMod 7.2, and after cpuTuner install, perform the following steps.
+wFrom clean install of CyanogenMod 7.2, and after cpuTuner install, perform the following steps.
 
 1. Open CPUTuner
 2. Grant root access
@@ -66,7 +66,7 @@ From clean install of CyanogenMod 7.2, and after cpuTuner install, perform the f
   * VM Heap Size - > **48m**
 
 ### ADWLauncher
-* Screen prefs
+* Screen preferences
   * Wallpaper scrolling - > **OFF**
 * Drawer settings
   * Animated Drawer - > **OFF**
@@ -74,7 +74,7 @@ From clean install of CyanogenMod 7.2, and after cpuTuner install, perform the f
 * General Behavior
   * Sense previews - > **OFF**
   * Show notifications - > **OFF**
-* System Prefs
+* System preferences
   * Scrolling cache - > **Disabled**
   * Home Orientation - > **Portrait**
 * UI Settings
