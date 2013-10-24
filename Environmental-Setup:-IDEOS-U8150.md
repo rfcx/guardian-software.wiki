@@ -7,7 +7,7 @@ From a factory reset IDEOS 8150, perform the following steps.
    * Applications
    * — Unknown Sources -> ON
    * — USB Debugging -> ON
-5. On computer, download **Z4Root** from `[ow.ly/q89pu](http://ow.ly/q89pu)`
+5. On computer, download **Z4Root** from [ow.ly/q89pu](http://ow.ly/q89pu)
 6. On computer, download **ClockworkMod Recovery 3.0.2.4 for IDEOS** from [ow.ly/q895E](http://ow.ly/q895E)
 7. Download CyanogenMod 7.2 from [ow.ly/q88TL](http://ow.ly/q88TL) (will be saved to SD card)
 8. Open z4root.apk, and run "Permanent Root". Process will complete, and device will reboot automatically.
