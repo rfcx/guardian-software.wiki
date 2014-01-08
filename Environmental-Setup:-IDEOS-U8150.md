@@ -16,7 +16,7 @@ From a factory reset IDEOS 8150, perform the following steps.
 10. On device hold **Power + Volume Down + End Call** buttons down for 5 seconds.
 11. Connect device to computer via USB
 12. In Terminal type: `fastboot devices` (you should see some feedback, if not reboot computer, not device)
-16. Type: `fastboot flash recovery recovery-clockwork-3.0.2.4-ideos.img`
+16. Type: `fastboot flash recovery recovery-clockwork-5.5.0.4-u8150.img`
 17. When complete, type: `fastboot reboot`
 18. Once rebooted, type: `adb reboot recovery`
 19. On device, from recovery mode
