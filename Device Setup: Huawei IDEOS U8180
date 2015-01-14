@@ -4,12 +4,12 @@
 0. Turn off device and remove battery
 1. Install Micro SD Card, install batttery, boot device
 2. Once fully booted, skip through setup process
-3. Flash Cyanogen 2.7 onto the device with the Clockework Orange rom manager.
-4. Preparation Settings for Auto Setup
+3. Preparation Settings for Auto Setup
    * Applications
    * — Unknown Sources -> ON
    * — Development -> Android Debugging -> ON
    * You may need to plug/unplug the phone to have adb recognize.
+4. Flash Cyanogen 2.7 onto the device with the Clockework Orange rom manager.
 5. Auto Configuation of Settings
     Note: Must be done from a clean install of Cyanogen 7.2 Rom. No settings, other than the ones in the previous step should have been touched.
     Note: To see the detailed list of settings that the automated script is changing consult <DETAILS FILE>.
@@ -37,9 +37,7 @@
     * Close the application.
 8. Setup CPU Tuner with RFCx Power Settings
     * Run the following shell commands to install the RFCx configurations:
-    * — adb shell sqlite3 /data/data/ch.amana.android.cputuner/databases/cputuner "INSERT INTO cpuProfiles VALUES (7, 'RFCx', 'conservative', 122880, 30720, 2, 0, 2, 1, 98, 90, 2, 3, 0, '', 1000, 0, 0);";
-    * — adb shell sqlite3 /data/data/ch.amana.android.cputuner/databases/cputuner "UPDATE triggers SET screenOffProfileId=7, batteryProfileId=7, powerProfileId=7, callInProgressProfileId=7, screenLockedProfileId=7;";
-    * — adb push settings-cpuTuner.xml /data/data/ch.amana.android.cputuner/shared_prefs/ch.amana.android.cputuner_preferences.xml;
+    * — adb shell sqlite3 /data/data/ch.amana.android.cputuner/databases/cputuner "INSERT INTO cpuProfiles VALUES (7, 'RFCx', 'conservative', 122880, 30720, 2, 0, 2, 1, 98, 90, 2, 3, 0, '', 1000, 0, 0);" && adb shell sqlite3 /data/data/ch.amana.android.cputuner/databases/cputuner "UPDATE triggers SET screenOffProfileId=7, batteryProfileId=7, powerProfileId=7, callInProgressProfileId=7, screenLockedProfileId=7;" && adb push settings-cpuTuner.xml /data/data/ch.amana.android.cputuner/shared_prefs/ch.amana.android.cputuner_preferences.xml;
     * Open the app and select the RFCx Profile from the profile list.
 9. Remove Un-neccessary Applications
     * Run the following shell commands to remove applications from the phone:
@@ -56,21 +54,21 @@
         rm -f /system/app/QuickSearchBox.apk; \
         rm -f /system/app/VoiceDialer.apk; \
         rm -f /system/app/RomManager.apk;";
-10. Reboot the device for the new settings and root access apps to take effect.
+10. Install FB2PNG Application to handle screenshots
+    * Run the following shell commands:
+    * — adb remount
+    * — adb push fb2png /data/local/
+    * — adb shell chmod 755 /data/local/fb2png
+11. Last Finalizations
+    * Be sure to remove all wallpapers, icons, and disable the wifi if used for any of the download steps.
+    * Turn off verbose logging for both the RFCx Updater and Guardian app if enabled.
+12. Reboot the device for the new settings and root access apps to take effect.
     Note: CPU-Tuner and RFCX Updater should start automatically with superuser privilages.
     * adb reboot
-11. Install the RFCx Guardian Application via the RFCx Updater Application
+13. Install the RFCx Guardian Application via the RFCx Updater Application
     Note: A sim card MUST be installed in the device prior to install. Clock sync errors during SSL certificate validation will occure otherwise.
     Note: This step is best performed with the device output being monitored via "adb catlog".
     * Open up the RFCx Updater app.
     * Bring up the menu.
     * Select the "API Check Version" option.
     * Select the "Run Install" option.
-12. Install FB2PNG Application to handle screenshots
-    * Run the following shell commands:
-    * — adb remount;
-    * — adb push fb2png /data/local/
-    * — adb shell chmod 755 /data/local/fb2png
-13. Last Finalizations
-    * Be sure to remove all wallpapers, icons, and disable the wifi if used for any of the download steps.
-    * Turn off verbose logging for both the RFCx Updater and Guardian app if enabled.
