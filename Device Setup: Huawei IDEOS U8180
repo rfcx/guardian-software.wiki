@@ -21,7 +21,7 @@
     * — CyanogenMod Settings -> Lockscreen -> Style Options -> Choose Background -> Color Fill -> Black
 6. Install the RFCx-Android-Updater Application
     * Run the following shell commands to install the app:
-    * — adb install rfcx-guardian-android-updater.apk;
+    * — adb install rfcx-guardian-android-updater-0.1.1.apk;
     * Open the newly installed app.
     * Grant root access.
     * Close the application.
