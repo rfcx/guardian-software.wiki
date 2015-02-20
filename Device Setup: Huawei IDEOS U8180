@@ -14,7 +14,7 @@
     Note: Must be done from a clean install of Cyanogen 7.2 Rom. No settings, other than the ones in the previous step should have been touched.
     Note: To see the detailed list of settings that the automated script is changing consult <DETAILS FILE>.
     * Grab the device's adb ID by running the command 'adb devices' at your bash prompt.
-    * Enter this device ID into the SettingsSetup.sh script, as the 'device' at the top of the script.
+    * Enter this device ID into the ScriptedSettingsSetup.sh script, as the 'device' at the top of the script.
     * Replace the example path on line #2 with the path to the android SDK, platform tools folder.
     * Save the script and run it from your command line.
     * Once the settings script has completed, one last setting must be changed manually:
