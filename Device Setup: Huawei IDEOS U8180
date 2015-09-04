@@ -37,7 +37,7 @@
     * Close the application.
 8. Setup CPU Tuner with RFCx Power Settings
     * Run the following shell commands to install the RFCx configurations:
-    * — adb shell sqlite3 /data/data/ch.amana.android.cputuner/databases/cputuner "INSERT INTO cpuProfiles VALUES (7, 'RFCx', 'conservative', 122880, 30720, 2, 0, 2, 1, 98, 90, 2, 3, 0, '', 1000, 0, 0);" && adb shell sqlite3 /data/data/ch.amana.android.cputuner/databases/cputuner "UPDATE triggers SET screenOffProfileId=7, batteryProfileId=7, powerProfileId=7, callInProgressProfileId=7, screenLockedProfileId=7;" && adb push settings-cpuTuner.xml /data/data/ch.amana.android.cputuner/shared_prefs/ch.amana.android.cputuner_preferences.xml;
+    * — adb shell sqlite3 /data/data/ch.amana.android.cputuner/databases/cputuner "INSERT INTO cpuProfiles VALUES (7, 'RFCx', 'conservative', 122880, 30720, 2, 0, 1, 1, 98, 90, 2, 3, 0, '', 1000, 0, 0);" && adb shell sqlite3 /data/data/ch.amana.android.cputuner/databases/cputuner "UPDATE triggers SET screenOffProfileId=7, batteryProfileId=7, powerProfileId=7, callInProgressProfileId=7, screenLockedProfileId=7;" && adb push settings-cpuTuner.xml /data/data/ch.amana.android.cputuner/shared_prefs/ch.amana.android.cputuner_preferences.xml;
     * Open the app and select the RFCx Profile from the profile list.
 9. Remove Un-neccessary Applications
     * Run the following shell commands to remove applications from the phone:
