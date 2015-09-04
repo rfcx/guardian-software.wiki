@@ -3,10 +3,14 @@ From a factory reset IDEOS 8150, perform the following steps.
 1. Turn off device and remove battery
 2. Install Micro SD Card, install batttery, boot device
 3. Once fully booted, skip through setup process
-4. Settings
+
+
+1. Settings
    * Applications
    * — Unknown Sources -> ON
    * — USB Debugging -> ON
+
+
 5. On computer, download **Z4Root** from **[ow.ly/q89pu](http://ow.ly/q89pu)**
 6. On computer, download **ClockworkMod Recovery 3.0.2.4 for IDEOS** from **[ow.ly/q895E](http://ow.ly/q895E)**
 7. Download **CyanogenMod 7.2** from **[get.cm/get/6tL](http://get.cm/get/6tL)** or **[ow.ly/q88TL](http://ow.ly/q88TL)** (will be saved to SD card)

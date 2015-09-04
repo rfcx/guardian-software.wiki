@@ -6,9 +6,8 @@ From clean install of CyanogenMod 7.2, and after cpuTuner install, perform the f
 4. Choose configuration -> Sophisticated
 5. Choose experience level -> Power User -> Save
 6. Close CPUTuner
-7. From ADB
-  `adb shell sqlite3 /data/data/ch.amana.android.cputuner/databases/cputuner "INSERT INTO cpuProfiles VALUES (7, 'RfCx', 'conservative', 122880, 30720, 2, 0, 2, 1, 98, 90, 2, 3, 0, '', 1000, 0, 0);`
-  `UPDATE triggers SET screenOffProfileId=7, batteryProfileId=7, powerProfileId=7, callInProgressProfileId=7, screenLockedProfileId=7;"`
+7. From computer shell
+  `adb shell sqlite3 /data/data/ch.amana.android.cputuner/databases/cputuner "INSERT INTO cpuProfiles VALUES (7, 'RFCx', 'conservative', 122880, 30720, 2, 0, 2, 1, 98, 90, 2, 3, 0, '', 1000, 0, 0);"; adb shell sqlite3 /data/data/ch.amana.android.cputuner/databases/cputuner "UPDATE triggers SET screenOffProfileId=7, batteryProfileId=7, powerProfileId=7, callInProgressProfileId=7, screenLockedProfileId=7;";`
 8. `curl -o cpuTuner.xml https://raw.github.com/wiki/rfcx/rfcx-src-android/dl/cpuTuner.xml; adb push cpuTuner.xml /data/data/ch.amana.android.cputuner/shared_prefs/ch.amana.android.cputuner_preferences.xml; rm cpuTuner.xml;`
 9. `adb reboot`
 
@@ -108,7 +107,7 @@ From clean install of CyanogenMod 7.2, and after cpuTuner install, perform the f
 ### Date & time
 * Automatic - > **ON**
 * Use 24-hour format - > **ON**
-* Select date format - > **31/12/20XX**
+* Select date format - > **20XX/12/31**
 
 ***
 
